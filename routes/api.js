@@ -1,10 +1,9 @@
 const express = require("express");
 const router = express.Router();
 const penulisController = require("../controller/penulisController");
-const komikController = require("../controller/komikController");
-const genreController = require("../controller/genreController");
-const authMiddleware = require("../middleware/authMiddleware");
-const uploadMiddleware = require("../middleware/uploadMiddleware");
+const komikController = require("../controller/komik.Controller");
+const authMiddleware = require("../Middleware/authMiddleware");
+const uploadMiddleware = require("../Middleware/uploadMiddleware");
 
 router.post("/register", penulisController.register);
 router.post("/login", penulisController.login);
